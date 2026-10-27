@@ -1,2 +1,8 @@
 # Trabalho-redesign
-Aura
+
+Componentes:
+
+.Adriel;
+.Brendo;
+.Emerson;
+.Hugo.
