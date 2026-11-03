@@ -117,4 +117,5 @@ As informações e imagens devem ser usadas conforme disponível nas fontes conf
 
 ## Componentes
 
-
+## Figma
+Guia de como transformar o design em código: [`docs/figma-para-codigo.md`](docs/figma-para-codigo.md).
