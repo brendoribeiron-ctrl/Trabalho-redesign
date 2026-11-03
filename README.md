@@ -57,11 +57,11 @@ Trabalho-redesign/
 | Cargo | Branch | Responsabilidade |
 |---|---|---|
 | 01 — Brendo | `feat/home` | Requisitos, organização da home e documentação |
-| Integrante 02 | `feat/layout-global` | Design system, header, footer, variáveis e CSS global |
-| Integrante 03 | `feat/catalogo-produtos` | Página de produtos |
-| Integrante 04 | `feat/solucoes-b2b` | Página de soluções/serviços |
-| Integrante 05 | `feat/institucional` | Página sobre a empresa |
-| Integrante 06 | `feat/contato` | Página de contato e experiência do usuário |
+| 02 — Adriel | `feat/layout-global` | Design system, header, footer, variáveis e CSS global |
+| 03 — Emerson | `feat/catalogo-produtos` | Página de produtos |
+| 04 — Hugo | `feat/solucoes-b2b` | Página de soluções/serviços |
+| 05 — Thailson | `feat/institucional` | Página sobre a empresa |
+| 06 — Alex | `feat/contato` | Página de contato e experiência do usuário |
 
 ## Fluxo Git
 - `main` fica como branch principal integrada.
