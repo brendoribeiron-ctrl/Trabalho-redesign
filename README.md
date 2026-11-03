@@ -1,8 +1,3 @@
-.Adriel;
-.Brendo;
-.Emerson;
-.Hugo;
-.Thailson
 # Trabalho-redesign
 
 Projeto acadêmico de redesign do site institucional da Barreiras Informática.
@@ -41,54 +36,32 @@ O Bootstrap é carregado via CDN no HTML, diretamente no `<head>` com um link pa
 ## Estrutura de pastas
 ```text
 Trabalho-redesign/
-├── assets/
-│   ├── img/
-│   │   ├── logo/
-│   │   ├── banners/
-│   │   ├── produtos/
-│   │   └── institucional/
-│   └── fonts/
-│
+├── assets/img/{logo,banners,produtos,institucional}/   imagens do projeto
+├── assets/fonts/
+├── components/        header.html e footer.html compartilhados
 ├── css/
-│   ├── variables.css
-│   ├── global.css
-│   └── pages/
-│       ├── home.css
-│       ├── produtos.css
-│       ├── solucoes.css
-│       ├── sobre.css
-│       └── contato.css
-│
+│   ├── variables.css  tokens do Design System
+│   ├── global.css     estilos globais
+│   └── pages/         home, produtos, solucoes, sobre, contato
 ├── js/
 │   ├── main.js
-│   └── pages/
-│       └── contato.js
-│
-├── pages/
-│   ├── produtos.html
-│   ├── solucoes.html
-│   ├── sobre.html
-│   └── contato.html
-│
-├── docs/
-│   ├── equipe.md
-│   ├── requisitos.md
-│   └── mapa-do-site.md
-│
-├── index.html
-├── README.md
-└── .gitignore
+│   ├── components.js  carrega header/footer (precisa de servidor)
+│   └── pages/contato.js
+├── pages/             produtos, solucoes, sobre, contato
+├── docs/              equipe, requisitos, mapa do site, Figma, issues
+├── .github/           templates de Pull Request e Issue
+└── index.html
 ```
 
 ## Equipe e branches
 | Cargo | Branch | Responsabilidade |
 |---|---|---|
-| Integrante 01 | `feat/home` | Requisitos, organização da home e documentação |
-| Integrante 02 | `feat/layout-global` | Design system, header, footer, variáveis e CSS global |
-| Integrante 03 | `feat/catalogo-produtos` | Página de produtos |
-| Integrante 04 | `feat/solucoes-b2b` | Página de soluções/serviços |
-| Integrante 05 | `feat/institucional` | Página sobre a empresa |
-| Integrante 06 | `feat/contato` | Página de contato e experiência do usuário |
+| 01 — Brendo | `feat/home` | Requisitos, organização da home e documentação |
+| 02 — Adriel | `feat/layout-global` | Design system, header, footer, variáveis e CSS global |
+| 03 — Emerson | `feat/catalogo-produtos` | Página de produtos |
+| 04 — Hugo | `feat/solucoes-b2b` | Página de soluções/serviços |
+| 05 — Thailson | `feat/institucional` | Página sobre a empresa |
+| 06 — Alex | `feat/contato` | Página de contato e experiência do usuário |
 
 ## Fluxo Git
 - `main` fica como branch principal integrada.
@@ -115,6 +88,15 @@ A publicação final é estática e depende da habilitação correta do GitHub P
 ## Créditos e fontes
 As informações e imagens devem ser usadas conforme disponível nas fontes confiáveis do projeto e do site oficial da empresa. Quando não houver confirmação, o conteúdo deve ser evitado ou marcado como pendente de validação.
 
-## Componentes
+## Integrantes
+Veja [`docs/integrantes.md`](docs/integrantes.md) e [`docs/equipe.md`](docs/equipe.md).
 
+## Figma
+Guia de como transformar o design em código: [`docs/figma-para-codigo.md`](docs/figma-para-codigo.md).
+Arquivo: https://www.figma.com/design/Ne6a0EJfcdxATzEYJGgXXb/Trabalho-de-redesign
 
+## Começando (todo integrante)
+1. `git clone` do repositório e abra no VS Code.
+2. Rode com Live Server (header/footer não carregam com `file://`).
+3. `git switch sua-branch` e `git pull origin main` para receber as atualizações.
+4. Edite só os arquivos da sua área (`docs/equipe.md`). Abra Pull Request para a `main`.
