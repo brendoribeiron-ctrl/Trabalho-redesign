@@ -1,6 +1,6 @@
 # Figma → código (guia da equipe)
 
-Link oficial do Figma: **PREENCHER** (colar aqui o link do arquivo "Redesign — Barreiras Informática")
+Link oficial do Figma: https://www.figma.com/design/Ne6a0EJfcdxATzEYJGgXXb/Trabalho-de-redesign
 
 ## Regra de ouro
 Cada pessoa só mexe no **seu frame** do Figma e nos **seus arquivos** (ver `equipe.md`).
