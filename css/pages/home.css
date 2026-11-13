@@ -1,0 +1,70 @@
+/* Home. Dono: integrante 01 (feat/home).
+   Usa os tokens de css/variables.css; os valores após a vírgula são reservas
+   até o Design System (integrante 02) preencher as variáveis. */
+
+.home-hero {
+  padding: var(--espaco-xl, 4rem) 0;
+  background: var(--cor-fundo-alt, #f1f4f9);
+}
+.home-eyebrow {
+  margin-bottom: .5rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--cor-primaria, #0d6efd);
+}
+.home-hero__titulo {
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.home-hero__texto {
+  font-size: 1.125rem;
+  max-width: 40rem;
+  margin-bottom: 1.5rem;
+}
+.home-hero__imagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  border: 2px dashed var(--cor-borda, #adb5bd);
+  border-radius: var(--raio, .75rem);
+  color: var(--cor-texto-suave, #6c757d);
+  background: #fff;
+}
+
+.home-secao { padding: var(--espaco-xl, 4rem) 0; }
+.home-secao--alt { background: var(--cor-fundo-alt, #f1f4f9); }
+.home-secao__titulo {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  margin-bottom: 1.5rem;
+}
+
+.home-card {
+  border-radius: var(--raio, .75rem);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.home-card:hover,
+.home-card:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .12);
+}
+
+.home-destaque {
+  height: 100%;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: var(--raio, .75rem);
+  border: 1px solid var(--cor-borda, #dee2e6);
+}
+
+.home-cta { padding: var(--espaco-xl, 4rem) 0; }
+
+@media (max-width: 767.98px) {
+  .home-hero, .home-secao, .home-cta { padding: 2.5rem 0; }
+  .home-hero__imagem { min-height: 180px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-card { transition: none; }
+}

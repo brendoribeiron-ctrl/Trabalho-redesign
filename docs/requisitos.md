@@ -24,3 +24,12 @@
 - Sem backend, login, checkout, carrinho ou banco de dados.
 - Formulários devem ser demonstrativos quando necessário.
 - Não há publicação oficial confirmada do GitHub Pages.
+
+## Requisitos da Home (integrante 01)
+- Hero com título, texto de apoio e dois botões (Ver produtos, Fale conosco).
+- Atalhos para as quatro páginas internas (Produtos, Soluções, Sobre, Contato).
+- Seção de destaques; conteúdo marcado como "PENDENTE DE VALIDAÇÃO" até ser confirmado.
+- Chamada final para a página de contato.
+- Header e footer vêm de `components/` (integrante 02); a Home só reserva `#site-header` e `#site-footer`.
+- Cores, espaçamentos e raios usam `var(--...)` com valores de reserva até o Design System ser publicado.
+- Imagem principal ainda pendente (`assets/img/banners/`).
