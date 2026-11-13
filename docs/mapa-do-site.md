@@ -33,5 +33,5 @@
 ## Estrutura da Home (`index.html`)
 1. Hero: título, texto, botões para Produtos e Contato.
 2. Atalhos: cards para Produtos, Soluções, Sobre e Contato.
-3. Destaques: três blocos pendentes de validação.
+3. Categorias: Informática, Papelaria e Móveis de escritório; bloco de soluções B2B.
 4. Chamada final: botão para Contato.

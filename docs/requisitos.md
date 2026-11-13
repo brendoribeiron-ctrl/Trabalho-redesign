@@ -28,8 +28,8 @@
 ## Requisitos da Home (integrante 01)
 - Hero com título, texto de apoio e dois botões (Ver produtos, Fale conosco).
 - Atalhos para as quatro páginas internas (Produtos, Soluções, Sobre, Contato).
-- Seção de destaques; conteúdo marcado como "PENDENTE DE VALIDAÇÃO" até ser confirmado.
+- Categorias (Informática, Papelaria, Móveis de escritório) e bloco de soluções B2B, com textos confirmados no site de referência (`docs/conteudo-site-referencia.md`).
 - Chamada final para a página de contato.
 - Header e footer vêm de `components/` (integrante 02); a Home só reserva `#site-header` e `#site-footer`.
 - Cores, espaçamentos e raios usam `var(--...)` com valores de reserva até o Design System ser publicado.
-- Imagem principal ainda pendente (`assets/img/banners/`).
+- Imagem principal ainda pendente (foto da fachada em `assets/img/banners/`, aguardando autorização de uso).
