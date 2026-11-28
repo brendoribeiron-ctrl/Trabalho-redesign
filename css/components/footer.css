@@ -58,45 +58,34 @@
 .site-footer__lista li.site-footer__info,
 .site-footer__texto.site-footer__info { font-size: .9rem; }
 
-/* Links (CLICÁVEIS): branco, negrito, sublinhado sempre visível e seta no fim; no hover viram o botão claro da home */
-.site-footer a {
-  color: #fff;
-  font-weight: 700;
-  text-decoration: underline;
-  text-decoration-color: #fff;
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 4px;
-  cursor: pointer;
-  border-radius: 999px;
-  padding: .1rem .6rem;
-  margin: -.1rem -.6rem;
-  transition: background-color .15s ease, color .15s ease;
-}
-.site-footer__lista a::after {
-  content: "\2192";
+/* Links (CLICÁVEIS): pílulas de fundo claro translúcido com texto branco; no hover ficam mais claras e sobem */
+.site-footer__lista { display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; }
+.site-footer__lista li { margin: 0; }
+.site-footer__lista a {
   display: inline-block;
-  margin-left: .4rem;
-  font-weight: 700;
+  padding: .5rem 1.1rem;
+  border-radius: 1.25rem;
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.3;
   text-decoration: none;
-  transition: transform .15s ease;
+  cursor: pointer;
+  transition: background-color .15s ease, transform .15s ease, box-shadow .15s ease;
 }
-.site-footer__lista a[href^="tel:"]::after,
-.site-footer__lista a[href^="mailto:"]::after,
-.site-footer__lista a[target="_blank"]::after { content: "\2197"; }
-.site-footer__lista a { display: inline-block; }
-.site-footer a:hover,
-.site-footer a:focus-visible {
-  background: #fff;
-  color: var(--cor-primaria-escura, #2e4a8b);
-  text-decoration-color: transparent;
+.site-footer__lista a:hover,
+.site-footer__lista a:focus-visible {
+  background: rgba(255, 255, 255, .3);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, .2);
 }
-.site-footer__lista a:hover::after,
-.site-footer__lista a:focus-visible::after { transform: translateX(3px); }
 .site-footer a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
-.site-footer a.site-footer__marca { text-decoration: none; }
-.site-footer a.site-footer__marca:hover,
-.site-footer a.site-footer__marca:focus-visible { background: transparent; color: #fff; }
+/* Descrição solta acima da lista de links */
+.site-footer__texto { margin: 0 0 .9rem; }
+
+.site-footer a.site-footer__marca { color: #fff; text-decoration: none; }
 .site-footer__marca span { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 5px; text-decoration-thickness: 2px; }
 .site-footer__marca:hover span,
 .site-footer__marca:focus-visible span { text-decoration-color: #fff; }
