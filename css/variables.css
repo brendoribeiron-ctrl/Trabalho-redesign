@@ -1,4 +1,31 @@
-/* Tokens do Design System. Dono: integrante 02. Preencher com os valores do Figma. */
+/* Tokens de design extraídos do Figma (Trabalho de redesign, página 1, frame "Frame 1").
+   Valores aproximados pela tela do Figma; ajustar quando o Design System (integrante 02) fechar as cores. */
+
 :root {
-  /* --cor-primaria: ; */
+  /* Cores */
+  --cor-primaria: #2563eb;          /* "Informática." e destaques */
+  --cor-primaria-escura: #2e4a8b;   /* botão principal */
+  --cor-texto: #000000;
+  --cor-texto-suave: #64748b;       /* botão secundário, textos de apoio */
+  --cor-fundo: #ffffff;
+  --cor-fundo-alt: #f1f4f9;
+  --cor-selo: #f4f4f4;              /* cartão inclinado do selo */
+  --cor-borda: #dee2e6;
+  --cor-borda-forte: #94a3b8;       /* bordas dos cartões, mais grossas */
+
+  /* Tipografia */
+  --fonte-titulo: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fonte-texto: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fonte-selo: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fonte-mono: 'Intel One Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  /* Formas e espaçamentos */
+  --raio: .75rem;
+  --raio-cartao: 1.25rem;           /* cantos dos cartões da home */
+  --espaco-xl: 4rem;
+  --raio-selo: 34px;                /* cantos do cartão do selo da hero */
+
+  /* Sombras dos cartões (iguais às do selo da hero) */
+  --sombra-cartao: 4px 4px 7px rgba(0, 0, 0, .25);
+  --sombra-cartao-hover: 6px 12px 20px rgba(0, 0, 0, .3);
 }

@@ -1,6 +1,49 @@
-<!-- Footer compartilhado. Dono: integrante 02 (feat/layout-global). -->
-<footer class="py-4">
-  <div class="container">
-    <p class="mb-0">Projeto acadêmico de redesign — não é o site oficial da Barreiras Informática.</p>
-  </div>
+<!-- Footer compartilhado com a logo da empresa. Os links usam {{root}}, trocado por js/components.js -->
+<footer class="site-footer">
+    <div class="container">
+        <a class="site-footer__marca" href="{{root}}index.html">
+            <img src="{{root}}assets/img/logo/logo-selo.png" alt="" width="52" height="52">
+            <span>Barreiras Informática</span>
+        </a>
+
+        <div class="site-footer__colunas">
+            <div>
+                <h2 class="site-footer__titulo">Produtos</h2>
+                <ul class="site-footer__lista">
+                    <li><a href="{{root}}pages/produtos.html#informatica">Informática</a></li>
+                    <li><a href="{{root}}pages/produtos.html#papelaria">Papelaria</a></li>
+                    <li><a href="{{root}}pages/produtos.html#moveis">Móveis de Escritório</a></li>
+                    <li><a href="{{root}}pages/produtos.html#papelaria">Volta às aulas</a></li>
+                    <li><a href="{{root}}pages/produtos.html#informatica">Nobreaks e estabilizadores</a></li>
+                    <li><a href="{{root}}pages/produtos.html#moveis">Cadeiras ergonômicas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="site-footer__titulo">Quem somos</h2>
+                <p class="site-footer__texto">Revendedora especializada em produtos de tecnologia, papelaria e móveis desde 1990.</p>
+                <ul class="site-footer__lista">
+                    <li><a href="{{root}}pages/sobre.html">Nossa história</a></li>
+                    <li><a href="{{root}}pages/solucoes.html">Soluções corporativas</a></li>
+                    <li><a href="{{root}}pages/contato.html">Como chegar</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="site-footer__titulo">Fale conosco</h2>
+                <ul class="site-footer__lista">
+                    <li>Av. Ruy Barbosa, nº 136 – Centro, Barreiras - BA</li>
+                    <li><a href="tel:+557736125050">(77) 3612-5050</a></li>
+                    <li><a href="mailto:televendas@grupobi.com.br">televendas@grupobi.com.br</a></li>
+                    <li>Seg-Sex, 8h às 18:30h</li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="site-footer__aviso">
+            Aviso legal: somos uma empresa independente de comércio varejista de tecnologia, papelaria e móveis. Não somos afiliados, representantes oficiais nem prestamos suporte técnico de fabricantes como Microsoft, Apple, Dell, HP, Lenovo, Samsung ou outras marcas. Para suporte técnico oficial, procure o fabricante.
+        </p>
+
+        <p class="site-footer__copia">
+            © 2026 Barreiras Informática. Todos os direitos reservados.
+        </p>
+    </div>
 </footer>

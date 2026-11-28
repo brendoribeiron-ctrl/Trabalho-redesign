@@ -3,17 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soluções | Barreiras Informática (redesign)</title>
+    <title>Soluções corporativas | Barreiras Informática</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Instrument+Sans:wght@600;700&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="../css/variables.css">
-    <link rel="stylesheet" href="../css/global.css">
-    <link rel="stylesheet" href="../css/pages/solucoes.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/pages/interna.css">
 </head>
 <body data-root="../">
     <div id="site-header"></div>
 
-    <main>
-        <!-- Integrante 04 (feat/solucoes-b2b): implementar Soluções aqui -->
+    <main id="conteudo">
+        <header class="interna-cabecalho">
+            <div class="container">
+                <a class="interna-botao interna-botao--secundario interna-voltar" href="../index.html">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                    Voltar para a home
+                </a>
+                <h1 class="interna-titulo">Soluções de TI <span>para empresas</span></h1>
+                <p class="interna-subtitulo">Fornecemos equipamentos, infraestrutura e consultoria especializada para empresas que buscam modernizar sua tecnologia e aumentar a produtividade.</p>
+            </div>
+        </header>
+
+        <section class="interna-secao" aria-labelledby="linhas">
+            <div class="container">
+                <div class="secao-topo">
+                    <h2 id="linhas" class="interna-secao__titulo">Como podemos ajudar</h2>
+                    <a class="secao-topo__link" href="https://wa.me/5577999948600" target="_blank" rel="noopener">Falar com a equipe <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <article class="interna-cartao">
+                            <h3>Infraestrutura de rede</h3>
+                            <p>Venda e implementação de equipamentos para redes corporativas robustas e seguras.</p>
+                            <ul>
+                                <li>Switches e roteadores empresariais</li>
+                                <li>Cabeamento estruturado</li>
+                                <li>Equipamentos de conectividade</li>
+                                <li>Projeto de infraestrutura</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <article class="interna-cartao">
+                            <h3>Equipamentos e hardware</h3>
+                            <p>Fornecimento de computadores, servidores e componentes para empresas de todos os portes.</p>
+                            <ul>
+                                <li>Estações de trabalho</li>
+                                <li>Servidores e storage</li>
+                                <li>Upgrades de hardware</li>
+                                <li>Componentes e peças</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <article class="interna-cartao">
+                            <h3>Montagem personalizada</h3>
+                            <p>Configuração e montagem de máquinas de alta performance sob medida para a sua operação.</p>
+                            <ul>
+                                <li>PCs de alto desempenho</li>
+                                <li>Workstations profissionais</li>
+                                <li>Configurações otimizadas</li>
+                                <li>Testes de qualidade</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <article class="interna-cartao">
+                            <h3>Atendimento exclusivo B2B</h3>
+                            <p>Nossa equipe especializada ajuda sua empresa a escolher os melhores equipamentos e soluções de TI para otimizar operações e reduzir custos.</p>
+                            <ul>
+                                <li>Produtos com garantia de fábrica</li>
+                                <li>Consultoria especializada</li>
+                                <li>Atendimento desde 1990 no Oeste da Bahia</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="interna-faixa">
+                    <p>Quer modernizar a tecnologia da sua empresa? Solicite uma consultoria corporativa.</p>
+                    <a class="interna-botao" href="https://wa.me/5577999948600" target="_blank" rel="noopener">Solicitar consultoria corporativa</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container interna-fim">
+            <a class="interna-botao interna-botao--secundario" href="../index.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                Voltar para a home
+            </a>
+        </div>
     </main>
 
     <div id="site-footer"></div>

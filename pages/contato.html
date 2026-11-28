@@ -3,17 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato | Barreiras Informática (redesign)</title>
+    <title>Contato | Barreiras Informática</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Instrument+Sans:wght@600;700&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="../css/variables.css">
-    <link rel="stylesheet" href="../css/global.css">
-    <link rel="stylesheet" href="../css/pages/contato.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/pages/interna.css">
 </head>
 <body data-root="../">
     <div id="site-header"></div>
 
-    <main>
-        <!-- Integrante 06 (feat/contato): implementar Contato aqui -->
+    <main id="conteudo">
+        <header class="interna-cabecalho">
+            <div class="container">
+                <a class="interna-botao interna-botao--secundario interna-voltar" href="../index.html">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                    Voltar para a home
+                </a>
+                <h1 class="interna-titulo">Estamos esperando <span>por você</span></h1>
+                <p class="interna-subtitulo">Venha conhecer nossa estrutura completa ou fale com a gente pelo WhatsApp.</p>
+            </div>
+        </header>
+
+        <section class="interna-secao" aria-labelledby="canais">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-6">
+                        <div class="interna-cartao">
+                            <h2 id="canais" class="h4 mb-3">Canais de atendimento</h2>
+                            <ul class="interna-contato-lista">
+                                <li>
+                                    <strong>Endereço</strong>
+                                    Avenida Ruy Barbosa, nº 136 – Centro, Barreiras - BA, CEP 47800-082
+                                    <div class="mt-2"><a href="https://maps.app.goo.gl/QLmAwtPd178qMSMF9" target="_blank" rel="noopener">Abrir no Maps</a></div>
+                                </li>
+                                <li>
+                                    <strong>Horário</strong>
+                                    Segunda a sexta-feira, 8h às 18:30h
+                                </li>
+                                <li>
+                                    <strong>Telefone fixo</strong>
+                                    <a href="tel:+557736125050">(77) 3612-5050</a>
+                                </li>
+                                <li>
+                                    <strong>WhatsApp</strong>
+                                    <a href="https://wa.me/5577999948600" target="_blank" rel="noopener">(77) 99994-8600</a>
+                                </li>
+                                <li>
+                                    <strong>E-mail</strong>
+                                    <a href="mailto:televendas@grupobi.com.br">televendas@grupobi.com.br</a>
+                                </li>
+                                <li>
+                                    <strong>Redes sociais</strong>
+                                    <a href="https://www.instagram.com/barreirasinformatica_" target="_blank" rel="noopener">Instagram</a> ·
+                                    <a href="https://www.facebook.com/share/1AEvH8m3eX/" target="_blank" rel="noopener">Facebook</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <div class="interna-cartao h-100">
+                            <h2 class="h4 mb-3">Fale com a gente</h2>
+                            <p>Nossa equipe está pronta para atender você pelo WhatsApp. Tire dúvidas, solicite orçamentos e garanta as melhores ofertas.</p>
+                            <a class="interna-botao" href="https://wa.me/5577999948600" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+                            <img class="interna-foto interna-foto--horizontal mt-4" src="../assets/img/institucional/fachada-900.webp" alt="Fachada da loja Barreiras Informática na Avenida Ruy Barbosa" loading="lazy" width="900" height="600">
+                            <p class="interna-aviso mt-4">Todo contato é feito por WhatsApp, telefone ou e-mail. Não há formulário nesta página.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container interna-fim">
+            <a class="interna-botao interna-botao--secundario" href="../index.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                Voltar para a home
+            </a>
+        </div>
     </main>
 
     <div id="site-footer"></div>
@@ -21,6 +91,5 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../js/components.js"></script>
     <script src="../js/main.js"></script>
-    <script src="../js/pages/contato.js"></script>
 </body>
 </html>
