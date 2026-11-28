@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Início | Barreiras Informática (redesign)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Instrument+Sans:wght@600;700&family=Montserrat:wght@700&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/global.css">
@@ -15,120 +18,46 @@
     <main id="conteudo">
         <!-- Hero -->
         <section class="home-hero" aria-labelledby="hero-titulo">
-            <div class="container">
-                <div class="row align-items-center g-4">
-                    <div class="col-lg-7">
-                        <p class="home-eyebrow">Desde 1990 · Oeste da Bahia</p>
-                        <h1 id="hero-titulo" class="home-hero__titulo">Sua referência em Informática, Papelaria e Móveis no Oeste da Bahia</h1>
-                        <p class="home-hero__texto">Equipamentos, peças e suprimentos de tecnologia para empresas e consumidores: computadores, notebooks, periféricos, material escolar e móveis para escritório.</p>
-                        <div class="d-flex flex-wrap gap-2">
-                            <a class="btn btn-primary btn-lg" href="pages/produtos.html">Ver produtos</a>
-                            <a class="btn btn-outline-primary btn-lg" href="pages/sobre.html">Conheça a loja</a>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <!-- PENDENTE: usar a foto da fachada em assets/img/banners/ quando houver autorização de uso -->
-                        <div class="home-hero__imagem" role="img" aria-label="Espaço reservado para imagem principal">
-                            <span>Imagem principal (pendente)</span>
-                        </div>
+            <!-- Cartões inclinados: selo da empresa (logo oficial em assets/img/logo/) e horário de atendimento -->
+            <div class="home-selos">
+                <div class="home-selo">
+                    <img class="home-selo__logo" src="assets/img/logo/logo-selo.png" alt="Logo da Barreiras Informática" width="42" height="42">
+                    <p class="home-selo__linha">· Desde 1990</p>
+                    <p class="home-selo__apoio">Garantia e Qualidade.</p>
+                    <div class="home-selo__anos" aria-label="Mais de 34 anos de empresa">
+                        <strong aria-hidden="true">+34</strong>
+                        <span aria-hidden="true">anos</span>
                     </div>
                 </div>
-            </div>
-        </section>
 
-        <!-- Atalhos para as páginas -->
-        <section class="home-secao" aria-labelledby="atalhos-titulo">
-            <div class="container">
-                <h2 id="atalhos-titulo" class="home-secao__titulo">O que você procura?</h2>
-                <div class="row g-4">
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <article class="card home-card h-100">
-                            <div class="card-body d-flex flex-column">
-                                <h3 class="h5 card-title">Produtos</h3>
-                                <p class="card-text">Veja o catálogo e as categorias de produtos.</p>
-                                <a class="stretched-link mt-auto" href="pages/produtos.html">Ir para Produtos</a>
-                            </div>
-                        </article>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <article class="card home-card h-100">
-                            <div class="card-body d-flex flex-column">
-                                <h3 class="h5 card-title">Soluções</h3>
-                                <p class="card-text">Serviços e soluções para empresas.</p>
-                                <a class="stretched-link mt-auto" href="pages/solucoes.html">Ir para Soluções</a>
-                            </div>
-                        </article>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <article class="card home-card h-100">
-                            <div class="card-body d-flex flex-column">
-                                <h3 class="h5 card-title">Sobre</h3>
-                                <p class="card-text">Conheça a empresa e a sua história.</p>
-                                <a class="stretched-link mt-auto" href="pages/sobre.html">Ir para Sobre</a>
-                            </div>
-                        </article>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <article class="card home-card h-100">
-                            <div class="card-body d-flex flex-column">
-                                <h3 class="h5 card-title">Contato</h3>
-                                <p class="card-text">Canais para falar com a equipe.</p>
-                                <a class="stretched-link mt-auto" href="pages/contato.html">Ir para Contato</a>
-                            </div>
-                        </article>
-                    </div>
+                <div class="home-selo home-selo--horario">
+                    <span class="home-selo__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    </span>
+                    <p class="home-selo__apoio home-selo__apoio--rotulo">Horário de atendimento</p>
+                    <p class="home-selo__linha home-selo__linha--destaque">Seg-Sex<br>8h-18:30h</p>
                 </div>
             </div>
-        </section>
 
-        <!-- Destaques (conteúdo confirmado no site de referência, docs/conteudo-site-referencia.md) -->
-        <section class="home-secao home-secao--alt" aria-labelledby="destaques-titulo">
             <div class="container">
-                <h2 id="destaques-titulo" class="home-secao__titulo">Nossas categorias</h2>
-                <div class="row g-4">
-                    <div class="col-12 col-md-4">
-                        <div class="home-destaque">
-                            <h3 class="h5">Informática</h3>
-                            <p>Notebooks e computadores, nobreaks e estabilizadores, tintas e cartuchos originais e periféricos.</p>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-4">
-                        <div class="home-destaque">
-                            <h3 class="h5">Papelaria</h3>
-                            <p>Cadernos e planners, mochilas e lancheiras, estojos e canetas e suprimentos para escritório.</p>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-4">
-                        <div class="home-destaque">
-                            <h3 class="h5">Móveis de escritório</h3>
-                            <p>Cadeiras ergonômicas e gamer, mesas e escrivaninhas, estantes e arquivos e mobiliário corporativo.</p>
-                        </div>
+                <div class="home-hero__conteudo">
+                    <h1 id="hero-titulo" class="home-hero__titulo">Barreiras<span>Informática.</span></h1>
+                    <p class="home-hero__texto">
+                        Venda de equipamentos, peças e suprimentos de tecnologia para empresas e consumidores.<br>
+                        Computadores, notebooks, periféricos, material escolar e móveis para escritório.
+                    </p>
+                    <div class="home-hero__acoes">
+                        <a class="home-botao home-botao--principal" href="pages/produtos.html">
+                            Conheça nossos produtos
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a class="home-botao home-botao--secundario" href="pages/contato.html">
+                            <!-- Ícone de loja (substitui o símbolo do Linux do Figma) -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 21V12M19 21V12M9 21v-5h6v5"/></svg>
+                            Conheça nossa loja
+                        </a>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Soluções para empresas -->
-        <section class="home-secao" aria-labelledby="b2b-titulo">
-            <div class="container">
-                <div class="row align-items-center g-4">
-                    <div class="col-lg-8">
-                        <h2 id="b2b-titulo" class="home-secao__titulo">Soluções de TI para empresas</h2>
-                        <p>Infraestrutura de rede, equipamentos e hardware, montagem personalizada e consultoria corporativa em tecnologia, com mais de 34 anos de mercado.</p>
-                    </div>
-                    <div class="col-lg-4 text-lg-end">
-                        <a class="btn btn-primary btn-lg" href="pages/solucoes.html">Ver soluções</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Chamada final -->
-        <section class="home-cta" aria-labelledby="cta-titulo">
-            <div class="container text-center">
-                <h2 id="cta-titulo" class="home-secao__titulo">Encontre exatamente o que você precisa</h2>
-                <p>Fale com a equipe da Barreiras Informática.</p>
-                <a class="btn btn-primary btn-lg" href="pages/contato.html">Ir para Contato</a>
             </div>
         </section>
     </main>
