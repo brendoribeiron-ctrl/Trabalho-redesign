@@ -7,6 +7,7 @@
   --cor-primaria-escura: #2e4a8b;   /* botão principal */
   --cor-texto: #000000;
   --cor-texto-suave: #64748b;       /* botão secundário, textos de apoio */
+  --cor-texto-apoio: #556377;       /* textos de apoio sobre cinza (contraste 5.5:1) */
   --cor-fundo: #ffffff;
   --cor-fundo-alt: #f1f4f9;
   --cor-selo: #f4f4f4;              /* cartão inclinado do selo */

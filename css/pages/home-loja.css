@@ -40,7 +40,7 @@
   margin: 0 0 1.75rem;
   font-size: 1.0625rem;
   line-height: 1.55;
-  color: var(--cor-texto-suave, #64748b);
+  color: var(--cor-texto-apoio, #556377);
 }
 
 .home-loja__grade {
@@ -96,7 +96,7 @@
 }
 .home-loja__foto figcaption span {
   font-size: .875rem;
-  color: var(--cor-texto-suave, #64748b);
+  color: var(--cor-texto-apoio, #556377);
 }
 
 @media (max-width: 767.98px) {
