@@ -160,7 +160,7 @@ body {
   margin: .25rem 0 0;
   font-weight: 700;
   font-size: .875rem;
-  opacity: .3;
+  color: var(--cor-texto-apoio, #556377); /* antes opacity .3 (contraste 2,1:1); agora 5,5:1 */
 }
 .home-selo__apoio--rotulo { margin: 0; }
 
