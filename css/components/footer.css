@@ -47,27 +47,42 @@
 
 .site-footer__lista { list-style: none; padding: 0; margin: 0; }
 
-/* Texto informativo (não clicável): cinza-claro neutro, peso normal, sem hover e sem cara de link */
+/* Texto informativo (NÃO clicável): peso normal, menor e cinza-azulado dessaturado; sem sublinhado, sem seta, sem hover */
 .site-footer__info {
-  color: rgba(255, 255, 255, .72);
+  color: #b4c0d9;
   font-weight: 400;
+  font-size: .9rem;
   cursor: default;
+  text-decoration: none;
 }
+.site-footer__lista li.site-footer__info,
+.site-footer__texto.site-footer__info { font-size: .9rem; }
 
-/* Links (clicáveis): branco, negrito e sublinhado; no hover viram o botão claro da home (fundo branco, azul da marca) */
+/* Links (CLICÁVEIS): branco, negrito, sublinhado sempre visível e seta no fim; no hover viram o botão claro da home */
 .site-footer a {
   color: #fff;
   font-weight: 700;
   text-decoration: underline;
-  text-decoration-color: rgba(255, 255, 255, .55);
+  text-decoration-color: #fff;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 4px;
   cursor: pointer;
   border-radius: 999px;
   padding: .1rem .6rem;
   margin: -.1rem -.6rem;
-  transition: background-color .15s ease, color .15s ease, text-decoration-color .15s ease;
+  transition: background-color .15s ease, color .15s ease;
 }
+.site-footer__lista a::after {
+  content: "\2192";
+  display: inline-block;
+  margin-left: .4rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .15s ease;
+}
+.site-footer__lista a[href^="tel:"]::after,
+.site-footer__lista a[href^="mailto:"]::after,
+.site-footer__lista a[target="_blank"]::after { content: "\2197"; }
 .site-footer__lista a { display: inline-block; }
 .site-footer a:hover,
 .site-footer a:focus-visible {
@@ -75,6 +90,8 @@
   color: var(--cor-primaria-escura, #2e4a8b);
   text-decoration-color: transparent;
 }
+.site-footer__lista a:hover::after,
+.site-footer__lista a:focus-visible::after { transform: translateX(3px); }
 .site-footer a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
 .site-footer a.site-footer__marca { text-decoration: none; }
@@ -92,13 +109,13 @@
   border-top: 1px solid rgba(255, 255, 255, .25);
   font-size: .875rem;
   line-height: 1.55;
-  color: rgba(255, 255, 255, .72);
+  color: #b4c0d9;
 }
 
 .site-footer__copia {
   margin: 0;
   font-size: .875rem;
-  color: rgba(255, 255, 255, .72);
+  color: #b4c0d9;
 }
 
 @media (max-width: 767.98px) {
