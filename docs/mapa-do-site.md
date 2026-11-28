@@ -29,3 +29,9 @@
 ## Observações
 - A nomenclatura pode variar entre “Soluções” e “Serviços” conforme a análise do site de referência.
 - O projeto é acadêmico e precisa manter semântica clara e conteúdo verificado.
+
+## Estrutura da Home (`index.html`)
+1. Hero: título, texto, botões para Produtos e Contato.
+2. Atalhos: cards para Produtos, Soluções, Sobre e Contato.
+3. Categorias: Informática, Papelaria e Móveis de escritório; bloco de soluções B2B.
+4. Chamada final: botão para Contato.

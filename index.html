@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Início | Barreiras Informática (redesign)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Instrument+Sans:wght@600;700&family=Montserrat:wght@700&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/global.css">
@@ -12,8 +15,51 @@
 <body data-root="">
     <div id="site-header"></div>
 
-    <main>
-        <!-- Integrante 01 (feat/home): implementar a Home aqui -->
+    <main id="conteudo">
+        <!-- Hero -->
+        <section class="home-hero" aria-labelledby="hero-titulo">
+            <!-- Cartões inclinados: selo da empresa (logo oficial em assets/img/logo/) e horário de atendimento -->
+            <div class="home-selos">
+                <div class="home-selo">
+                    <img class="home-selo__logo" src="assets/img/logo/logo-selo.png" alt="Logo da Barreiras Informática" width="42" height="42">
+                    <p class="home-selo__linha">· Desde 1990</p>
+                    <p class="home-selo__apoio">Garantia e Qualidade.</p>
+                    <div class="home-selo__anos" aria-label="Mais de 34 anos de empresa">
+                        <strong aria-hidden="true">+34</strong>
+                        <span aria-hidden="true">anos</span>
+                    </div>
+                </div>
+
+                <div class="home-selo home-selo--horario">
+                    <span class="home-selo__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    </span>
+                    <p class="home-selo__apoio home-selo__apoio--rotulo">Horário de atendimento</p>
+                    <p class="home-selo__linha home-selo__linha--destaque">Seg-Sex<br>8h-18:30h</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="home-hero__conteudo">
+                    <h1 id="hero-titulo" class="home-hero__titulo">Barreiras<span>Informática.</span></h1>
+                    <p class="home-hero__texto">
+                        Venda de equipamentos, peças e suprimentos de tecnologia para empresas e consumidores.<br>
+                        Computadores, notebooks, periféricos, material escolar e móveis para escritório.
+                    </p>
+                    <div class="home-hero__acoes">
+                        <a class="home-botao home-botao--principal" href="pages/produtos.html">
+                            Conheça nossos produtos
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a class="home-botao home-botao--secundario" href="pages/contato.html">
+                            <!-- Ícone de loja (substitui o símbolo do Linux do Figma) -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 21V12M19 21V12M9 21v-5h6v5"/></svg>
+                            Conheça nossa loja
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <div id="site-footer"></div>
