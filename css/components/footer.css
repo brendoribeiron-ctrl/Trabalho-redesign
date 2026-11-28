@@ -8,8 +8,11 @@
   font-family: var(--fonte-texto, system-ui, sans-serif);
 }
 
-.site-footer__marca {
+.site-footer a.site-footer__marca {
   display: inline-flex;
+  padding: 0;
+  margin-left: 0;
+  margin-right: 0;
   align-items: center;
   gap: .75rem;
   margin-bottom: 2rem;
@@ -18,7 +21,6 @@
   font-size: 1.5rem;
   letter-spacing: -.02em;
 }
-.site-footer__marca:hover { text-decoration: none; opacity: 1; }
 .site-footer__marca img { display: block; width: 52px; height: 52px; border-radius: 50%; }
 
 .site-footer__colunas {
@@ -45,13 +47,42 @@
 
 .site-footer__lista { list-style: none; padding: 0; margin: 0; }
 
-.site-footer a { color: #fff; text-decoration: none; }
+/* Texto informativo (não clicável): cinza-claro neutro, peso normal, sem hover e sem cara de link */
+.site-footer__info {
+  color: rgba(255, 255, 255, .72);
+  font-weight: 400;
+  cursor: default;
+}
+
+/* Links (clicáveis): branco, negrito e sublinhado; no hover viram o botão claro da home (fundo branco, azul da marca) */
+.site-footer a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, .55);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: .1rem .6rem;
+  margin: -.1rem -.6rem;
+  transition: background-color .15s ease, color .15s ease, text-decoration-color .15s ease;
+}
 .site-footer__lista a { display: inline-block; }
-.site-footer a { transition: opacity .15s ease, transform .15s ease; }
-.site-footer__lista a:hover,
-.site-footer__lista a:focus-visible { transform: translateX(4px); }
 .site-footer a:hover,
-.site-footer a:focus-visible { text-decoration: underline; opacity: .8; }
+.site-footer a:focus-visible {
+  background: #fff;
+  color: var(--cor-primaria-escura, #2e4a8b);
+  text-decoration-color: transparent;
+}
+.site-footer a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+.site-footer a.site-footer__marca { text-decoration: none; }
+.site-footer a.site-footer__marca:hover,
+.site-footer a.site-footer__marca:focus-visible { background: transparent; color: #fff; }
+.site-footer__marca span { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.site-footer__marca:hover span,
+.site-footer__marca:focus-visible span { text-decoration-color: #fff; }
 .site-footer__marca img { transition: transform .2s ease; }
 .site-footer__marca:hover img { transform: rotate(-8deg) scale(1.05); }
 
@@ -61,13 +92,13 @@
   border-top: 1px solid rgba(255, 255, 255, .25);
   font-size: .875rem;
   line-height: 1.55;
-  color: rgba(255, 255, 255, .8);
+  color: rgba(255, 255, 255, .72);
 }
 
 .site-footer__copia {
   margin: 0;
   font-size: .875rem;
-  color: rgba(255, 255, 255, .8);
+  color: rgba(255, 255, 255, .72);
 }
 
 @media (max-width: 767.98px) {
