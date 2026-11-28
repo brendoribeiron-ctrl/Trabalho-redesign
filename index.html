@@ -4,16 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Início | Barreiras Informática (redesign)</title>
+    <meta name="description" content="Página inicial do redesign acadêmico da Barreiras Informática: produtos, soluções, sobre e contato.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/pages/home.css">
 </head>
-<body data-root="">
+<body data-root="" class="home-page">
+    <a class="visually-hidden-focusable skip-link" href="#conteudo">Pular para o conteúdo</a>
     <div id="site-header"></div>
 
-    <main>
-        <!-- Integrante 01 (feat/home): implementar a Home aqui -->
+    <main id="conteudo">
+        <!-- Hero -->
+        <section class="home-hero" aria-labelledby="home-titulo">
+            <div class="container">
+                <div class="row align-items-end g-4">
+                    <div class="col-lg-7">
+                        <p class="home-etiqueta">01 / INÍCIO</p>
+                        <h1 id="home-titulo" class="home-titulo">Barreiras Informática</h1>
+                        <p class="home-lead">Apresentação institucional da empresa e caminhos claros para produtos, soluções, informações sobre a empresa e contato.</p>
+                        <div class="home-acoes">
+                            <a class="btn home-btn home-btn--primario" href="pages/produtos.html">Ver produtos</a>
+                            <a class="btn home-btn home-btn--secundario" href="pages/contato.html">Falar com a empresa</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="home-painel" role="img" aria-label="Espaço reservado para o logotipo oficial, pendente de validação">
+                            <span class="home-painel__rotulo">Logotipo oficial</span>
+                            <span class="home-painel__nota">Pendente de validação com o material original</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Caminhos -->
+        <section class="home-secao" aria-labelledby="home-caminhos">
+            <div class="container">
+                <header class="home-secao__cabecalho">
+                    <p class="home-etiqueta">02 / NAVEGAÇÃO</p>
+                    <h2 id="home-caminhos" class="home-subtitulo">Explore o site</h2>
+                </header>
+                <div class="row g-0 home-grade">
+                    <div class="col-sm-6 col-lg-3">
+                        <a class="home-card" href="pages/produtos.html">
+                            <span class="home-card__numero">A</span>
+                            <h3 class="home-card__titulo">Produtos</h3>
+                            <p class="home-card__texto">Catálogo e categorias de produtos.</p>
+                            <span class="home-card__seta" aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <a class="home-card" href="pages/solucoes.html">
+                            <span class="home-card__numero">B</span>
+                            <h3 class="home-card__titulo">Soluções</h3>
+                            <p class="home-card__texto">Soluções e serviços para empresas.</p>
+                            <span class="home-card__seta" aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <a class="home-card" href="pages/sobre.html">
+                            <span class="home-card__numero">C</span>
+                            <h3 class="home-card__titulo">Sobre</h3>
+                            <p class="home-card__texto">Apresentação institucional da empresa.</p>
+                            <span class="home-card__seta" aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <a class="home-card" href="pages/contato.html">
+                            <span class="home-card__numero">D</span>
+                            <h3 class="home-card__titulo">Contato</h3>
+                            <p class="home-card__texto">Canais de comunicação com a empresa.</p>
+                            <span class="home-card__seta" aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Institucional -->
+        <section class="home-secao home-secao--destaque" aria-labelledby="home-institucional">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <p class="home-etiqueta">03 / EMPRESA</p>
+                        <h2 id="home-institucional" class="home-subtitulo">Sobre a empresa</h2>
+                    </div>
+                    <div class="col-lg-8">
+                        <p class="home-texto">Texto institucional da página inicial. <span class="home-pendente">[pendente de validação com o site oficial]</span></p>
+                        <a class="home-link" href="pages/sobre.html">Conhecer a empresa</a>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <div id="site-footer"></div>

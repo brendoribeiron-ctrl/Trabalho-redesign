@@ -1,0 +1,298 @@
+/*
+ * Home (feat/home) — dono: integrante 01.
+ * Tokens ficam escopados em .home-page para não editar css/variables.css (integrante 02).
+ * Quando os tokens forem aprovados, migrar para :root em css/variables.css.
+ * Contraste testado contra #0D1926 (WCAG AA).
+ */
+.home-page {
+  --color-background: #0D1926;
+  --color-primary: #14283D;
+  --color-surface: #1B3044;
+  --color-surface-elevated: #243D54;
+  --color-border: #385168;
+  --color-text-primary: #F1EFE8;
+  --color-text-secondary: #B8C4D0;
+  --color-text-muted: #8194A7;
+  --color-accent: #1769D2;
+  --color-accent-highlight: #4B94F5;
+  --color-brand-accent: #E84B32; /* provisório: validar com o logotipo */
+  --font-primary: "Space Grotesk", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --border-width: 1px;
+  --radius: 2px;
+  --section-spacing: 5rem;
+}
+
+body.home-page {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.home-page :focus-visible {
+  outline: 2px solid var(--color-accent-highlight);
+  outline-offset: 2px;
+}
+
+.home-page .skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 0.5rem;
+  z-index: 10;
+  background: var(--color-accent);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+}
+
+/* Header compartilhado (integrante 02): ajuste local para fundo escuro */
+.home-page .navbar {
+  background-color: var(--color-background);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+.home-page .navbar-brand,
+.home-page .navbar .nav-link {
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+.home-page .navbar .nav-link:hover,
+.home-page .navbar .nav-link:focus {
+  color: var(--color-accent-highlight);
+}
+.home-page .navbar-toggler {
+  border-color: var(--color-border);
+}
+.home-page .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* Footer compartilhado: ajuste local */
+.home-page footer {
+  background-color: var(--color-primary);
+  border-top: var(--border-width) solid var(--color-border);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Tipografia de apoio */
+.home-etiqueta {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--color-accent-highlight);
+  margin-bottom: 0.75rem;
+}
+
+.home-titulo {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.home-subtitulo {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.home-lead {
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  color: var(--color-text-secondary);
+  max-width: 40rem;
+  margin-bottom: 2rem;
+}
+
+.home-texto {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  max-width: 65ch;
+}
+
+.home-pendente {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-brand-accent);
+}
+
+/* Hero */
+.home-hero {
+  padding: 4rem 0 var(--section-spacing);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.home-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.home-btn {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  border-radius: var(--radius);
+  padding: 0.85rem 1.5rem;
+  border: var(--border-width) solid transparent;
+  min-height: 48px;
+}
+
+.home-btn--primario {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+.home-btn--primario:hover,
+.home-btn--primario:focus {
+  background-color: var(--color-accent-highlight);
+  border-color: var(--color-accent-highlight);
+  color: var(--color-background);
+}
+
+.home-btn--secundario {
+  background-color: transparent;
+  border-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+}
+.home-btn--secundario:hover,
+.home-btn--secundario:focus {
+  background-color: var(--color-text-primary);
+  color: var(--color-background);
+}
+
+.home-painel {
+  position: relative;
+  min-height: 280px;
+  border: var(--border-width) solid var(--color-border);
+  background-color: var(--color-surface);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--radius);
+}
+.home-painel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background-color: var(--color-accent);
+}
+.home-painel__rotulo {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.home-painel__nota {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* Seções */
+.home-secao {
+  padding: var(--section-spacing) 0;
+}
+.home-secao--destaque {
+  background-color: var(--color-primary);
+  border-top: var(--border-width) solid var(--color-border);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+.home-secao__cabecalho {
+  margin-bottom: 2.5rem;
+}
+
+/* Cards de navegação: grade com bordas aparentes */
+.home-grade {
+  border: var(--border-width) solid var(--color-border);
+}
+.home-grade > [class*="col-"] {
+  border-right: var(--border-width) solid var(--color-border);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 240px;
+  padding: 1.5rem;
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  text-decoration: none;
+  border-radius: 0;
+  transition: background-color 0.15s ease;
+}
+.home-card:hover,
+.home-card:focus {
+  background-color: var(--color-surface-elevated);
+  color: var(--color-text-primary);
+}
+
+.home-card__numero {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-accent-highlight);
+  margin-bottom: auto;
+}
+.home-card__titulo {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 1.5rem;
+  margin: 2.5rem 0 0.5rem;
+}
+.home-card__texto {
+  color: var(--color-text-secondary);
+  font-size: 0.98rem;
+  margin-bottom: 1rem;
+}
+.home-card__seta {
+  font-size: 1.25rem;
+  color: var(--color-accent-highlight);
+}
+
+.home-link {
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-weight: 600;
+  color: var(--color-accent-highlight);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.home-link:hover,
+.home-link:focus {
+  color: var(--color-text-primary);
+}
+
+/* Responsividade: gutter de 16px no mobile, sem scroll horizontal */
+@media (max-width: 575.98px) {
+  .home-page .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .home-hero {
+    padding-top: 2.5rem;
+  }
+  .home-secao {
+    padding: 3.5rem 0;
+  }
+  .home-acoes .home-btn {
+    width: 100%;
+  }
+  .home-card {
+    min-height: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-card {
+    transition: none;
+  }
+}
